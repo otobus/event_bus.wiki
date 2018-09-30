@@ -9,7 +9,7 @@ The package can be installed by adding `event_bus_metrics` to your list of depen
 ```elixir
 def deps do
   [
-    {:event_bus_metrics, "~> 0.2"}
+    {:event_bus_metrics, "~> 0.3"}
   ]
 end
 ```
