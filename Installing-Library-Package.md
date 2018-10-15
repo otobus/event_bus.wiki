@@ -17,7 +17,7 @@ In your project's root directory, run `mix deps.get` shell command to fetch the 
 Resolving Hex dependencies...
 Dependency resolution completed:
 New:
-  event_bus 1.5.1
+  event_bus 1.5.2
 * Getting event_bus (Hex package)
 
 ```
